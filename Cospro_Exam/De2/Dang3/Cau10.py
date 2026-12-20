@@ -26,3 +26,4 @@ print(solution(3))
 #     - Nhánh "0" -> "00" -> "000" (đủ 3 ký tự, lưu), quay lui thêm "1" -> "001" (lưu)
 #     - Quay lại "0", thêm "1" -> "01" -> chỉ được thêm "0" -> "010" (lưu)
 #     - Quay lại "", thêm "1" -> "1" -> chỉ được thêm "0" -> "10" -> thêm "0" thành "100" (lưu), quay lui thêm "1" thành "101" (lưu)
+# Kết quả trả về: ['000', '001', '010', '100', '101']
